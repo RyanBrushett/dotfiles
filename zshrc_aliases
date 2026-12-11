@@ -16,8 +16,9 @@ alias prettymd='prettier --prose-wrap always --print-width 90 --write'
 
 # Work Stuff
 alias vim='/opt/homebrew/bin/nvim'
-alias rt='bundle exec ruby -I test'
-alias be='bundle exec'
+alias rt='noglob bundle exec ruby -I test'
+alias be='noglob bundle exec'
+alias rake='noglob rake'
 alias secret-santa='secret-sender'
 
 # Stupid Stuff
